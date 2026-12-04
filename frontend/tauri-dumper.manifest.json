@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "/home/nerva/toLinux/reverse/installer/ChessAnalyzer.exe",
+    "sha256": "4198b75b65910db1e7828e706fd5e2d390af65e481540f64d44bcd4631e052b6",
+    "file_size": 9042944,
+    "binary_kind": "pe",
+    "architecture": "X86_64"
+  },
+  "assets": [
+    {
+      "name": "/activation.js",
+      "location": {
+        "header_offset": 6546416,
+        "name_offset": 6520708,
+        "data_offset": 6520722,
+        "data_size_offset": 6546440,
+        "original_compressed_size": 1135,
+        "scan_range": {
+          "start": 6394880,
+          "length": 2268380
+        }
+      },
+      "original_compressed_size": 1135,
+      "decompressed_size": 3132,
+      "compressed_sha256": "8f4b90ee1427c5afdb4e8426287089cabea1f45bb5f1eb45887a13093401c763"
+    },
+    {
+      "name": "/panel.js",
+      "location": {
+        "header_offset": 6546448,
+        "name_offset": 6521857,
+        "data_offset": 6521866,
+        "data_size_offset": 6546472,
+        "original_compressed_size": 4788,
+        "scan_range": {
+          "start": 6394880,
+          "length": 2268380
+        }
+      },
+      "original_compressed_size": 4788,
+      "decompressed_size": 13547,
+      "compressed_sha256": "3ebbffbc9e2aa8ff5c9a600275c841885e9065a01705951c13dc231a3a28a1cb"
+    },
+    {
+      "name": "/magnet.js",
+      "location": {
+        "header_offset": 6546480,
+        "name_offset": 6526654,
+        "data_offset": 6526664,
+        "data_size_offset": 6546504,
+        "original_compressed_size": 1475,
+        "scan_range": {
+          "start": 6394880,
+          "length": 2268380
+        }
+      },
+      "original_compressed_size": 1475,
+      "decompressed_size": 3820,
+      "compressed_sha256": "5597b63ceabc9d49ec663bac50b414d06a03a5e1a8d4957f00c890ded8b1b761"
+    },
+    {
+      "name": "/panel.css",
+      "location": {
+        "header_offset": 6546512,
+        "name_offset": 6528139,
+        "data_offset": 6528149,
+        "data_size_offset": 6546536,
+        "original_compressed_size": 3105,
+        "scan_range": {
+          "start": 6394880,
+          "length": 2268380
+        }
+      },
+      "original_compressed_size": 3105,
+      "decompressed_size": 10394,
+      "compressed_sha256": "5927228a215139aa717f264e63585cf45315721deb1e4f11536117366abc2ec4"
+    },
+    {
+      "name": "/motion.js",
+      "location": {
+        "header_offset": 6546544,
+        "name_offset": 6531254,
+        "data_offset": 6531264,
+        "data_size_offset": 6546568,
+        "original_compressed_size": 2181,
+        "scan_range": {
+          "start": 6394880,
+          "length": 2268380
+        }
+      },
+      "original_compressed_size": 2181,
+      "decompressed_size": 6291,
+      "compressed_sha256": "5aaf17873c7868361574c885ffb03ac52d857b0a60defc2ff6b329673669dfd8"
+    },
+    {
+      "name": "/board.css",
+      "location": {
+        "header_offset": 6546576,
+        "name_offset": 6533445,
+        "data_offset": 6533455,
+        "data_size_offset": 6546600,
+        "original_compressed_size": 683,
+        "scan_range": {
+          "start": 6394880,
+          "length": 2268380
+        }
+      },
+      "original_compressed_size": 683,
+      "decompressed_size": 1740,
+      "compressed_sha256": "9ee2424fa9dbee3d01f3c6f81e093a7ed400efde6aa7a174421c9e15e50aec08"
+    },
+    {
+      "name": "/settings.css",
+      "location": {
+        "header_offset": 6546608,
+        "name_offset": 6534138,
+        "data_offset": 6534151,
+        "data_size_offset": 6546632,
+        "original_compressed_size": 2191,
+        "scan_range": {
+          "start": 6394880,
+          "length": 2268380
+        }
+      },
+      "original_compressed_size": 2191,
+      "decompressed_size": 7755,
+      "compressed_sha256": "9034369984eb15724f8f8e27ace7e37cefc0a1e16688c318a86c59a53b5bb14d"
+    },
+    {
+      "name": "/controls.js",
+      "location": {
+        "header_offset": 6546640,
+        "name_offset": 6536342,
+        "data_offset": 6536354,
+        "data_size_offset": 6546664,
+        "original_compressed_size": 5743,
+        "scan_range": {
+          "start": 6394880,
+          "length": 2268380
+        }
+      },
+      "original_compressed_size": 5743,
+      "decompressed_size": 15300,
+      "compressed_sha256": "539b2e6a57bf95e098710d7bf232efe698f0b44085e4daf3246ec41ca0c88a5f"
+    },
+    {
+      "name": "/index.html",
+      "location": {
+        "header_offset": 6546672,
+        "name_offset": 6542097,
+        "data_offset": 6542108,
+        "data_size_offset": 6546696,
+        "original_compressed_size": 1106,
+        "scan_range": {
+          "start": 6394880,
+          "length": 2268380
+        }
+      },
+      "original_compressed_size": 1106,
+      "decompressed_size": 3392,
+      "compressed_sha256": "4746cd7a7aa98d343c87df764ca25425c16225c60093e953c0980bc86ebe602f"
+    },
+    {
+      "name": "/board.js",
+      "location": {
+        "header_offset": 6546704,
+        "name_offset": 6543214,
+        "data_offset": 6543223,
+        "data_size_offset": 6546728,
+        "original_compressed_size": 3186,
+        "scan_range": {
+          "start": 6394880,
+          "length": 2268380
+        }
+      },
+      "original_compressed_size": 3186,
+      "decompressed_size": 9464,
+      "compressed_sha256": "b140d8693667a090ce637791caa41ed03da5f59838f9c01da5361e4073edaa6a"
+    }
+  ]
+}

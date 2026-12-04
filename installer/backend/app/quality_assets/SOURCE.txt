@@ -1,0 +1,6 @@
+Move classification artwork by Chess.com
+Source: Chess.com Brand Resources, Icons, Move Classifications
+https://www.chess.com/article/view/chess-com-brand-resources#Classifications
+
+The PNGs in this directory are the original 512 × 512 transparent images.
+ChessAnalyzer assigns its move grades locally.

@@ -1,0 +1,18 @@
+{
+  "source": "https://images.chesscomfiles.com/chess-themes/pieces/neo/150/",
+  "note": "Existing official chess.com fixture templates, retained unchanged for offline recognition. No CC0 claim is made for these images.",
+  "files_sha256": {
+    "bB.png": "59349443767335bc8b47dcfc1890758c92b8ab8e87a255c936ec169a18e6389b",
+    "bK.png": "c09b1167939bd621f34fd8e2eb61783cf8b05488b57d9ac4086d65a9078aecfb",
+    "bN.png": "275ac695a3e9ace8d69dd24e92d8c87a4d24c0e43ad574ad126d0ca114859f89",
+    "bP.png": "f08d909dae78fea657d0f3e3e17934827b14875f5956acd05029dfc8b2409f4d",
+    "bQ.png": "bd8986a904cae5e8a86c5e1de7e5734d99deb44f56446c2ff8ce9cc9744b6aee",
+    "bR.png": "c530327e93bfe8e8671e6a6bcde194be91ea4af8c9a34e2337e7c1c77045d4fa",
+    "wB.png": "7ed09af26337e7eabac21a0b7bc13b8bfbf33ae0ab6b9362355e83bc094fa1a5",
+    "wK.png": "9d9267de989c3fc0eb3c2e1c977a66b4760edc7f54cbf9331a8e153954a4e117",
+    "wN.png": "acc06d8468247e8dbafb28d2057951918da4a4a21e136b625b54cea965715ea5",
+    "wP.png": "3424551afb3ee4640ada641d02f7f4384a036ccaf2b3828726bb4a6217a8e8d6",
+    "wQ.png": "d840072e6adbe79d38e07ec094885fb7b8ebb7392f24e24c197a0e48e5c81f97",
+    "wR.png": "7bef4db8dbb61252f334618f50fd9aa22e688c24826acc885827478aada75a49"
+  }
+}
